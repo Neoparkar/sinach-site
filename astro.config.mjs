@@ -6,6 +6,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'SINACH Studio',
+			logo: { src: './src/assets/sinach-logo.svg', replacesTitle: true },
       description: 'API Security & Vulnerability Management Desktop Studio.',
       customCss: ['./src/styles/custom.css'],
       head: [
