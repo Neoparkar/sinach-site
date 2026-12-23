@@ -12,7 +12,7 @@ description: API Security Studio for Windows — built on Tauri v2, Rust, and Re
 | **SINACH_0.1.0_x64-setup.exe** | NSIS (`.exe`) | Recommended for standard user installs |
 | **SINACH_0.1.0_x64_en-US.msi** | Windows Installer (`.msi`) | Recommended for enterprise / managed rollouts |
 
-> Update the download links above once your **GitHub Release (`v0.1.0`)** is published.
+> Releases and installers are published at [github.com/Neoparkar/sinach-releases](https://github.com/Neoparkar/sinach-releases/releases).
 
 ## Key Features
 * **Pre-built Security Collections:** Includes collections for Qualys VMDR & PA, Rapid7 InsightVM API v3, and Tenable Vulnerability Management.
