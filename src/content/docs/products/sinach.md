@@ -27,3 +27,5 @@ description: API Security Studio for Windows — built on Tauri v2, Rust, and Re
 * [Install SINACH Studio →](/sinach/installation/)
 * [Quickstart & How to Operate →](/sinach/quickstart/)
 * [Compare Free vs. Pro →](/pricing/)
+
+> **Windows SmartScreen notice:** Because `v0.1.0` is an early unsigned build, Windows may show **"Windows protected your PC"**. Click **More info → Run anyway** to proceed with installation.

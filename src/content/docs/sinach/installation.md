@@ -28,3 +28,5 @@ Get-FileHash .\SINACH_0.1.0_x64-setup.exe -Algorithm SHA256
 ```
 
 Compare the output hash against the checksum published on the GitHub Release page.
+
+> **Windows SmartScreen notice:** Because `v0.1.0` is an early unsigned build, Windows may show **"Windows protected your PC"**. Click **More info → Run anyway** to proceed with installation.
