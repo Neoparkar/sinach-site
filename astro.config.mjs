@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-  site: 'https://sinach-site.pages.dev',
+  site: 'https://sinach.vulnverse.in',
   integrations: [
     starlight({
       title: 'SINACH Studio',
