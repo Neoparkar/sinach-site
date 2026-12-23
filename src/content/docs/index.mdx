@@ -1,0 +1,111 @@
+---
+title: API Security Tools Built for Engineers
+description: Fast, local-first desktop utilities for API security testing and vulnerability management.
+template: splash
+hero:
+  tagline: Lightweight, signed Windows desktop software for testing vulnerability management APIs — zero browser bloat, zero cloud lock-in.
+  actions:
+    - text: Download SINACH v0.1.0
+      link: /products/sinach/
+      icon: right-arrow
+    - text: Read Installation Guide
+      link: /sinach/installation/
+      icon: open-book
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<div class="sinach-mockup">
+  <div class="sinach-mockup-bar">
+    <div class="sinach-dots"><span></span><span></span><span></span></div>
+    <span>SINACH — API Security Studio v0.1.0</span>
+    <span style="color:#22c55e;">● PRO</span>
+  </div>
+  <div class="sinach-mockup-body">
+    <div class="sinach-mockup-side">
+      <div style="font-size:0.7rem;opacity:0.55;margin-bottom:0.4rem;">COLLECTIONS</div>
+      <div class="active">▸ Qualys VMDR</div>
+      <div>▸ Rapid7 InsightVM</div>
+      <div>▸ Tenable VM</div>
+      <div>▸ Custom APIs</div>
+    </div>
+    <div class="sinach-mockup-main">
+      <div class="sinach-req-line">
+        <span class="sinach-method">GET</span>
+        <span>&#123;&#123;base_url&#125;&#125;/api/2.0/fo/asset/host/?action=list</span>
+      </div>
+      <pre class="sinach-json">HTTP/1.1 200 OK   •   142 ms   •   TLS 1.3
+&#123;
+  "status": "verified",
+  "engine": "SINACH Local Runtime (Rust / Tauri v2)",
+  "credential_store": "Windows Credential Manager",
+  "updates": "Ed25519 Signed"
+&#125;</pre>
+    </div>
+  </div>
+</div>
+
+<div class="sinach-stats">
+  <div class="sinach-stat">
+    <strong>~3.8 MB</strong>
+    <span>Native Windows installer</span>
+  </div>
+  <div class="sinach-stat">
+    <strong>Local-First</strong>
+    <span>Requests stay on your machine</span>
+  </div>
+  <div class="sinach-stat">
+    <strong>Ed25519</strong>
+    <span>Signed auto-updates</span>
+  </div>
+  <div class="sinach-stat">
+    <strong>2 Devices</strong>
+    <span>Per Pro license key</span>
+  </div>
+</div>
+
+## Products
+
+<CardGrid>
+  <Card icon="rocket" title="SINACH Studio (v0.1.0)">
+    Pre-built collections for **Qualys VMDR**, **Rapid7 InsightVM**, and **Tenable**, plus Postman `.json` & cURL import, environments, and a dedicated Security tab.
+    <br />
+    <a class="sinach-card-link" href="/products/sinach/">Explore SINACH Studio →</a>
+  </Card>
+  <Card icon="puzzle" title="Future Utilities">
+    Built as a multi-product hub so new security tools, documentation, downloads, and changelogs launch cleanly under one roof.
+    <br />
+    <a class="sinach-card-link" href="/pricing/">View Pricing →</a>
+  </Card>
+</CardGrid>
+
+## Why Engineers Switch to SINACH
+
+<CardGrid>
+  <Card icon="laptop" title="Zero Browser Bloat">
+    Built on **Tauri v2, Rust, and React** — launches instantly without dragging a full Chromium runtime into memory.
+  </Card>
+  <Card icon="seti:lock" title="Security-First Storage">
+    Pro license keys are stored in the **Windows Credential Manager**, not plaintext config files.
+  </Card>
+  <Card icon="setting" title="Built-In VM Workflows">
+    Ships with ready-to-use collections for enterprise vulnerability management APIs instead of starting from scratch.
+  </Card>
+  <Card icon="approve-check-circle" title="Simple Licensing">
+    Free core workflow with an optional Pro license, transparent pricing, and straightforward 2-device activation/deactivation.
+  </Card>
+</CardGrid>
+
+<footer class="sinach-footer">
+  <span>© 2026 SINACH Studio</span>
+  <div class="sinach-footer-links">
+    <a href="/products/sinach/">Download</a>
+    <a href="/sinach/installation/">Docs</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/support/">Support</a>
+    <a href="/terms/">Terms</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/refund/">Refund Policy</a>
+  </div>
+</footer>
