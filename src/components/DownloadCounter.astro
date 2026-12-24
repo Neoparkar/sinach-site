@@ -1,0 +1,60 @@
+﻿---
+// Live GitHub Releases Download Counter pill for sinach.vulnverse.in
+---
+
+<div class="dl-pill" aria-live="polite">
+  <span class="dl-dot" aria-hidden="true"></span>
+  <span class="dl-label">Downloads:</span>
+  <span id="sinach-dl-count" class="dl-value">—</span>
+</div>
+
+<script>
+  (async () => {
+    const el = document.getElementById("sinach-dl-count");
+    if (!el) return;
+    try {
+      const res = await fetch("https://api.github.com/repos/Neoparkar/sinach-releases/releases");
+      if (!res.ok) return;
+      const releases = await res.json();
+      const total = releases
+        .flatMap((r) => r.assets || [])
+        .filter((a) => a.name && a.name.toLowerCase().endsWith(".msi"))
+        .reduce((sum, a) => sum + (a.download_count || 0), 0);
+      el.textContent = total.toLocaleString();
+    } catch {
+      el.textContent = "—";
+    }
+  })();
+</script>
+
+<style>
+  .dl-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.3rem 0.75rem;
+    background: #111318;
+    border: 1px solid rgba(249, 115, 22, 0.28);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    line-height: 1;
+    color: #d1d5db;
+    margin: 0.75rem 0;
+  }
+  .dl-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #f97316;
+    box-shadow: 0 0 8px rgba(249, 115, 22, 0.7);
+  }
+  .dl-label {
+    color: #9ca3af;
+    font-weight: 500;
+  }
+  .dl-value {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-weight: 700;
+    color: #f9fafb;
+  }
+</style>
