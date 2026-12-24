@@ -47,6 +47,7 @@
     border-radius: 50%;
     background: #f97316;
     box-shadow: 0 0 8px rgba(249, 115, 22, 0.7);
+    animation: dl-blink 1.4s ease-in-out infinite;
   }
   .dl-label {
     color: #9ca3af;
@@ -56,5 +57,22 @@
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     font-weight: 700;
     color: #f9fafb;
+  }
+
+  @keyframes dl-blink {
+    0%, 100% {
+      opacity: 1;
+      box-shadow: 0 0 8px rgba(249, 115, 22, 0.85);
+    }
+    50% {
+      opacity: 0.2;
+      box-shadow: 0 0 2px rgba(249, 115, 22, 0.2);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dl-dot {
+      animation: none;
+    }
   }
 </style>
